@@ -13,3 +13,8 @@ variable "default_tags" {
   type        = map(string)
   description = "set of default tags to apply everywhere"
 }
+
+variable "relay_target_url" {
+  description = "Target URL for the relay function"
+  type        = string
+}

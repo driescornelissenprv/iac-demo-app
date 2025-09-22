@@ -16,4 +16,4 @@ build-mailfunction:
 	mkdir output/mailfunction/MailEventFunction && cp mailfunction/MailEventFunction/function.json output/mailfunction/MailEventFunction/function.json
 
 clean:
-	rm -rf output
+	rm -rf output/

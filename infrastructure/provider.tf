@@ -13,11 +13,17 @@ terraform {
       version = "2.6.0"
     }
   }
+  cloud {
+    organization = "AE_NV"
+    workspaces {
+      tags = []
+  }
+}
   required_version = ">= 1.5.7"
 }
 
 # Configure the Azure provider
 provider "azurerm" {
   features {}
+  subscription_id = "f3780644-8b67-4bbc-9037-bfc99c5c15ff"
 }
-
